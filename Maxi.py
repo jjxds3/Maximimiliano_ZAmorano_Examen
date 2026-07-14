@@ -13,6 +13,10 @@ def leer_opcion():
                 print("Debes seleccionar una opcion valida")
 
 
+
+
+
+
 input("========== MENÚ PRINCIPAL ==========")
 input("1. Unidades por categoría")
 input("2. Búsqueda de productos por rango de precio")
